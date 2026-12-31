@@ -43,4 +43,13 @@
     <module>pinot-pulsar</module>
   </modules>
 
+  <dependencyManagement>
+    <dependencies>
+      <dependency>
+        <groupId>com.google.guava</groupId>
+        <artifactId>guava</artifactId>
+        <version>33.7.2-jre</version>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
 </project>
