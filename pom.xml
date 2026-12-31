@@ -151,7 +151,7 @@
     <zkclient.version>0.11</zkclient.version>
     <jackson.version>2.21.2</jackson.version>
     <zookeeper.version>3.9.5</zookeeper.version>
-    <async-http-client.version>3.0.9</async-http-client.version>
+    <async-http-client.version>3.0.14</async-http-client.version>
     <jersey.version>2.48</jersey.version>
     <hk2.version>2.6.1</hk2.version>
     <swagger.version>1.6.16</swagger.version>
@@ -160,7 +160,7 @@
     <jsonpath.version>2.10.0</jsonpath.version>
     <jsonsmart.version>2.6.0</jsonsmart.version>
     <quartz.version>2.5.2</quartz.version>
-    <calcite.version>1.40.0</calcite.version>
+    <calcite.version>1.42.0</calcite.version>
     <immutables.version>2.12.1</immutables.version>
     <lucene.version>9.12.0</lucene.version>
     <reflections.version>0.10.2</reflections.version>
@@ -168,10 +168,10 @@
     <yammer-metrics.version>2.2.0</yammer-metrics.version>
     <!-- helix-core, spark-core use libraries from io.dropwizard.metrics -->
     <dropwizard-metrics.version>4.2.38</dropwizard-metrics.version>
-    <snappy-java.version>1.1.10.8</snappy-java.version>
+    <snappy-java.version>1.1.10.9</snappy-java.version>
     <zstd-jni.version>1.5.7-7</zstd-jni.version>
-    <lz4-java.version>1.11.0</lz4-java.version>
-    <libthrift.verion>0.22.0</libthrift.verion>
+    <lz4-java.version>1.11.4</lz4-java.version>
+    <libthrift.verion>0.25.0</libthrift.verion>
     <log4j.version>2.25.4</log4j.version>
     <slf4j.version>2.0.17</slf4j.version>
     <netty.version>4.1.132.Final</netty.version>
@@ -213,8 +213,8 @@
     <jopt-simple.version>5.0.4</jopt-simple.version>
 
     <spark3.version>3.5.8</spark3.version>
-    <kafka3.version>3.9.2</kafka3.version>
-    <kafka4.version>4.2.0</kafka4.version>
+    <kafka3.version>4.2.2</kafka3.version>
+    <kafka4.version>4.2.2</kafka4.version>
     <confluent.version>8.2.0</confluent.version>
     <pulsar.version>4.0.9</pulsar.version>
     <flink.version>1.20.3</flink.version>
@@ -226,7 +226,7 @@
     <commons-compress.version>1.28.0</commons-compress.version>
     <commons-math3.version>3.6.1</commons-math3.version>
     <commons-csv.version>1.14.1</commons-csv.version>
-    <commons-configuration2.version>2.14.0</commons-configuration2.version>
+    <commons-configuration2.version>2.15.0</commons-configuration2.version>
     <commons-beanutils.version>1.11.0</commons-beanutils.version>
     <commons-io.version>2.21.0</commons-io.version>
     <commons-codec.version>1.21.0</commons-codec.version>
@@ -252,8 +252,8 @@
     <!-- HTTP Components Libraries -->
     <httpclient.version>4.5.14</httpclient.version>
     <httpcore.version>4.4.16</httpcore.version>
-    <httpclient5.version>5.6</httpclient5.version>
-    <httpcore5.version>5.4.2</httpcore5.version>
+    <httpclient5.version>5.6.4</httpclient5.version>
+    <httpcore5.version>5.4.3</httpcore5.version>
 
     <!-- Google Libraries -->
     <protobuf.version>4.34.0</protobuf.version>
@@ -292,7 +292,7 @@
     <woodstox.version>7.1.1</woodstox.version>
     <curator.version>5.9.0</curator.version>
     <javassist.version>3.30.2-GA</javassist.version>
-    <bouncycastle.version>1.84</bouncycastle.version>
+    <bouncycastle.version>1.85</bouncycastle.version>
     <aircompressor.version>2.0.3</aircompressor.version>
     <jna.version>5.18.1</jna.version>
     <jnr-ffi.version>2.2.19</jnr-ffi.version>
@@ -2214,6 +2214,21 @@
         <version>${assertj.version}</version>
         <type>pom</type>
         <scope>import</scope>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents.core5</groupId>
+        <artifactId>httpcore5-h2</artifactId>
+        <version>5.4.3</version>
+      </dependency>
+      <dependency>
+        <groupId>com.google.guava</groupId>
+        <artifactId>guava</artifactId>
+        <version>33.7.2-jre</version>
+      </dependency>
+      <dependency>
+        <groupId>io.projectreactor</groupId>
+        <artifactId>reactor-core</artifactId>
+        <version>3.8.7</version>
       </dependency>
     </dependencies>
   </dependencyManagement>
