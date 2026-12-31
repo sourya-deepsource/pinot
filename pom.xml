@@ -168,13 +168,13 @@
     <yammer-metrics.version>2.2.0</yammer-metrics.version>
     <!-- helix-core, spark-core use libraries from io.dropwizard.metrics -->
     <dropwizard-metrics.version>4.2.38</dropwizard-metrics.version>
-    <snappy-java.version>1.1.10.8</snappy-java.version>
+    <snappy-java.version>1.1.10.9</snappy-java.version>
     <zstd-jni.version>1.5.7-7</zstd-jni.version>
-    <lz4-java.version>1.11.0</lz4-java.version>
-    <libthrift.verion>0.22.0</libthrift.verion>
-    <log4j.version>2.25.4</log4j.version>
+    <lz4-java.version>1.11.4</lz4-java.version>
+    <libthrift.verion>0.25.0</libthrift.verion>
+    <log4j.version>2.25.5</log4j.version>
     <slf4j.version>2.0.17</slf4j.version>
-    <netty.version>4.1.132.Final</netty.version>
+    <netty.version>4.1.137.Final</netty.version>
     <reactivestreams.version>1.0.4</reactivestreams.version>
     <jts.version>1.20.0</jts.version>
     <h3.version>4.4.0</h3.version>
@@ -214,7 +214,7 @@
 
     <spark3.version>3.5.8</spark3.version>
     <kafka3.version>3.9.2</kafka3.version>
-    <kafka4.version>4.2.0</kafka4.version>
+    <kafka4.version>4.2.2</kafka4.version>
     <confluent.version>8.2.0</confluent.version>
     <pulsar.version>4.0.9</pulsar.version>
     <flink.version>1.20.3</flink.version>
@@ -226,7 +226,7 @@
     <commons-compress.version>1.28.0</commons-compress.version>
     <commons-math3.version>3.6.1</commons-math3.version>
     <commons-csv.version>1.14.1</commons-csv.version>
-    <commons-configuration2.version>2.14.0</commons-configuration2.version>
+    <commons-configuration2.version>2.15.0</commons-configuration2.version>
     <commons-beanutils.version>1.11.0</commons-beanutils.version>
     <commons-io.version>2.21.0</commons-io.version>
     <commons-codec.version>1.21.0</commons-codec.version>
@@ -252,8 +252,8 @@
     <!-- HTTP Components Libraries -->
     <httpclient.version>4.5.14</httpclient.version>
     <httpcore.version>4.4.16</httpcore.version>
-    <httpclient5.version>5.6</httpclient5.version>
-    <httpcore5.version>5.4.2</httpcore5.version>
+    <httpclient5.version>5.6.4</httpclient5.version>
+    <httpcore5.version>5.4.3</httpcore5.version>
 
     <!-- Google Libraries -->
     <protobuf.version>4.34.0</protobuf.version>
@@ -282,7 +282,7 @@
     <fmpp.version>0.9.16</fmpp.version>
 
     <!-- Solve conflicts and vulnerabilities -->
-    <kerby.version>2.1.1</kerby.version>
+    <kerby.version>2.1.2</kerby.version>
     <jline.version>4.0.12</jline.version>
     <wildfly.version>2.0.1</wildfly.version>
     <jettison.version>1.5.5</jettison.version>
@@ -292,7 +292,7 @@
     <woodstox.version>7.1.1</woodstox.version>
     <curator.version>5.9.0</curator.version>
     <javassist.version>3.30.2-GA</javassist.version>
-    <bouncycastle.version>1.84</bouncycastle.version>
+    <bouncycastle.version>1.85</bouncycastle.version>
     <aircompressor.version>2.0.3</aircompressor.version>
     <jna.version>5.18.1</jna.version>
     <jnr-ffi.version>2.2.19</jnr-ffi.version>
@@ -325,6 +325,22 @@
     <archiver.compress>true</archiver.compress>
     <archiver.recompressZippedFiles>true</archiver.recompressZippedFiles>
     <japicmp.skip>true</japicmp.skip>
+    <guava.version>33.7.2-jre</guava.version>
+    <opentelemetry-api.version>1.67.0</opentelemetry-api.version>
+    <opentelemetry-api-incubator.version>1.67.0-alpha</opentelemetry-api-incubator.version>
+    <opentelemetry-common.version>1.67.0</opentelemetry-common.version>
+    <opentelemetry-context.version>1.67.0</opentelemetry-context.version>
+    <httpcore5-h2.version>5.4.3</httpcore5-h2.version>
+    <wire-runtime-jvm.version>6.3.0</wire-runtime-jvm.version>
+    <wire-schema-jvm.version>6.3.0</wire-schema-jvm.version>
+    <reactor-core.version>3.8.7</reactor-core.version>
+    <opentelemetry-sdk.version>1.67.0</opentelemetry-sdk.version>
+    <opentelemetry-sdk-common.version>1.67.0</opentelemetry-sdk-common.version>
+    <opentelemetry-sdk-extension-autoconfigure-spi.version>1.67.0</opentelemetry-sdk-extension-autoconfigure-spi.version>
+    <opentelemetry-sdk-logs.version>1.67.0</opentelemetry-sdk-logs.version>
+    <opentelemetry-sdk-metrics.version>1.67.0</opentelemetry-sdk-metrics.version>
+    <opentelemetry-sdk-trace.version>1.67.0</opentelemetry-sdk-trace.version>
+    <jspecify.version>1.0.1</jspecify.version>
   </properties>
 
   <profiles>
@@ -2214,6 +2230,86 @@
         <version>${assertj.version}</version>
         <type>pom</type>
         <scope>import</scope>
+      </dependency>
+      <dependency>
+        <groupId>com.google.guava</groupId>
+        <artifactId>guava</artifactId>
+        <version>${guava.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.opentelemetry</groupId>
+        <artifactId>opentelemetry-api</artifactId>
+        <version>${opentelemetry-api.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.opentelemetry</groupId>
+        <artifactId>opentelemetry-api-incubator</artifactId>
+        <version>${opentelemetry-api-incubator.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.opentelemetry</groupId>
+        <artifactId>opentelemetry-common</artifactId>
+        <version>${opentelemetry-common.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.opentelemetry</groupId>
+        <artifactId>opentelemetry-context</artifactId>
+        <version>${opentelemetry-context.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents.core5</groupId>
+        <artifactId>httpcore5-h2</artifactId>
+        <version>${httpcore5-h2.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>com.squareup.wire</groupId>
+        <artifactId>wire-runtime-jvm</artifactId>
+        <version>${wire-runtime-jvm.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>com.squareup.wire</groupId>
+        <artifactId>wire-schema-jvm</artifactId>
+        <version>${wire-schema-jvm.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.projectreactor</groupId>
+        <artifactId>reactor-core</artifactId>
+        <version>${reactor-core.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.opentelemetry</groupId>
+        <artifactId>opentelemetry-sdk</artifactId>
+        <version>${opentelemetry-sdk.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.opentelemetry</groupId>
+        <artifactId>opentelemetry-sdk-common</artifactId>
+        <version>${opentelemetry-sdk-common.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.opentelemetry</groupId>
+        <artifactId>opentelemetry-sdk-extension-autoconfigure-spi</artifactId>
+        <version>${opentelemetry-sdk-extension-autoconfigure-spi.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.opentelemetry</groupId>
+        <artifactId>opentelemetry-sdk-logs</artifactId>
+        <version>${opentelemetry-sdk-logs.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.opentelemetry</groupId>
+        <artifactId>opentelemetry-sdk-metrics</artifactId>
+        <version>${opentelemetry-sdk-metrics.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.opentelemetry</groupId>
+        <artifactId>opentelemetry-sdk-trace</artifactId>
+        <version>${opentelemetry-sdk-trace.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.jspecify</groupId>
+        <artifactId>jspecify</artifactId>
+        <version>${jspecify.version}</version>
       </dependency>
     </dependencies>
   </dependencyManagement>
